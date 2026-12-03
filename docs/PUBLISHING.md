@@ -1,6 +1,6 @@
 # 发布清单
 
-把 `cell-prison` 推上 GitHub 需要的东西，按顺序做一遍即可。下面假设 GitHub 用户名是 **Jelx**、仓库名是 **cell-prison**，用到了就替换成你自己的。
+把 `cell-prison` 推上 GitHub 需要的东西，按顺序做一遍即可。下面假设 GitHub 用户名是 **Jelx-Liu**、仓库名是 **cell-prison**，用到了就替换成你自己的。
 
 ## 0. 需要准备的材料
 
@@ -36,7 +36,7 @@ git commit -m "feat: 死狱细胞 v1.0.0 — 单文件 HTML5 动作 roguelite"
 然后推送：
 
 ```bash
-git remote add origin https://github.com/Jelx/cell-prison.git
+git remote add origin https://github.com/Jelx-Liu/cell-prison.git
 git push -u origin main
 ```
 
@@ -47,7 +47,7 @@ git push -u origin main
 一分钟后可访问：
 
 ```
-https://jelx.github.io/cell-prison/
+https://jelx-liu.github.io/cell-prison/
 ```
 
 因为游戏就是根目录的 `index.html`，不需要任何构建配置。
@@ -57,7 +57,7 @@ https://jelx.github.io/cell-prison/
 **About（右上角齿轮）**
 
 - Description：`单文件 HTML5 横版动作 roguelite：30 层地牢、30 个多阶段 Boss、12 种怪物、元素联动与永久成长。`
-- Website：`https://jelx.github.io/cell-prison/`
+- Website：`https://jelx-liu.github.io/cell-prison/`
 - Topics：
 
 ```
