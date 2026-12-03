@@ -5,6 +5,14 @@
 **《死狱细胞》** 是一款单文件 HTML5 横版动作 roguelite。纯 Canvas 2D 程序化绘制，**没有任何外部资源、依赖或网络请求** —— 一个 `index.html` 打开即玩，也可以直接部署到 GitHub Pages。
 
 <p align="center">
+  <a href="https://jelx-liu.github.io/cell-prison/"><img src="https://img.shields.io/badge/%E2%96%B6_%E5%9C%A8%E7%BA%BF%E7%8E%A9-%E5%85%8D%E5%AE%89%E8%A3%85%EF%BC%8C%E7%82%B9%E5%8D%B3%E5%BC%80%E5%A7%8B-2fe0c0?style=for-the-badge&labelColor=0d1117" alt="在线游玩"></a>
+  <a href="https://github.com/Jelx-Liu/cell-prison/releases/latest"><img src="https://img.shields.io/badge/%E2%87%93_%E4%B8%8B%E8%BD%BD-Windows_%E7%89%88-6ea8ff?style=for-the-badge&labelColor=0d1117" alt="下载 Windows 版"></a>
+  <img src="https://img.shields.io/badge/HTML5-Canvas_2D-9aa7b8?style=flat-square&labelColor=0d1117" alt="HTML5 Canvas">
+  <img src="https://img.shields.io/badge/dependencies-0-9aa7b8?style=flat-square&labelColor=0d1117" alt="零依赖">
+  <img src="https://img.shields.io/badge/license-MIT-9aa7b8?style=flat-square&labelColor=0d1117" alt="MIT">
+</p>
+
+<p align="center">
   <img src="screenshots/title.jpg" alt="标题界面" width="860">
 </p>
 
@@ -40,9 +48,13 @@
 
 ## 立即游玩
 
-### 方式一：直接打开网页
+### 方式一：在线直接玩（推荐）
 
-下载仓库后双击 `index.html`，或用任意静态服务器托管：
+**https://jelx-liu.github.io/cell-prison/** —— 打开就能玩，手机浏览器也可以，无需下载。
+
+### 方式二：本地打开 `index.html`
+
+下载或克隆仓库后双击 `index.html`，或用任意静态服务器托管：
 
 ```bash
 python -m http.server 8000
@@ -51,9 +63,9 @@ python -m http.server 8000
 
 > 推荐使用本地服务器或 GitHub Pages：`file://` 下部分浏览器会限制 localStorage，导致存档与设置无法保存。
 
-### 方式二：Windows 独立 exe
+### 方式三：Windows 独立 exe
 
-从 [Releases](../../releases) 下载 `CellPrison-win64.zip`，解压后双击 `死狱细胞.exe`。
+从 [最新 Release](https://github.com/Jelx-Liu/cell-prison/releases/latest) 下载 `CellPrison-win64.zip`（约 123 KB），解压后双击 `死狱细胞.exe`。
 exe 是一个极小的 .NET 启动器：把内嵌的 `game.html` 释放到同目录 `CellPrison_data\`，再用 Edge 的 `--app` 模式打开，无需安装运行时。
 
 ---
