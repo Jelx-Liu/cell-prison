@@ -50,7 +50,9 @@
 
 ### 方式一：在线直接玩（推荐）
 
-**https://jelx-liu.github.io/cell-prison/** —— 打开就能玩，手机浏览器也可以，无需下载。
+**https://jelx-liu.github.io/cell-prison/** —— 电脑浏览器打开就能玩，无需下载、无需安装。
+
+> 需要键盘或手柄：目前没有触屏操作，手机 / 平板打开只能看画面，等后续版本。
 
 ### 方式二：本地打开 `index.html`
 
